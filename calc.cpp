@@ -33,7 +33,7 @@ double calculate(int n, double x)
     {
         y = 1;
         for (int j = 2; j <= n - 2; j++)
-            y *= j * j;
+            y *= j + j; // Помилка, має бути j * j
     }
     else
     {
